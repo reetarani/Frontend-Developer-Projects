@@ -1,0 +1,107 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #000000;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  width: 90%;
+  max-width: 320px;
+  padding: 20px;
+  background: #171717;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  text-align: right;
+  padding: 10px;
+  font-size: 28px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* Perfect circle on any screen */
+  font-size: clamp(18px, 4vw, 25px);  /* Auto-adjusting text */
+  border: none;
+  background: #e0e0e0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #848fd4;
+}
+
+.all-clear {
+  background: #3847e9;
+  color: white;
+}
+.clear{
+background: #0dd1c4;
+  color: white;
+}
+.operator {
+  background: #e4ae0a;
+  color: white;
+}
+.operator:hover {
+  background: #192fc4;
+  color: white;
+}
+
+.clear:hover, .all-clear:hover {
+  background: #d32f2f;
+}
+
+// History Box Styles
+.history-box {
+  margin-top: 20px;
+  background: #222;
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 16px;
+}
+
+.history-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #8fa2ff;
+}
+
+#history div {
+  padding: 5px 0;
+  border-bottom: 1px solid #444;
+}
+
+.clear-history {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border: none;
+  background: #ff4444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
